@@ -12,8 +12,3 @@ An app based on the Pomodoro technique to help manage your time more efficiently
   🔘 Start, Reset and Stop buttons.
   
  💜 Beautiful gradient background of hot pink, purple and blue.
-
- ### To be added:
-  ☑️ To do list tab that lets you add up to 10 tasks.
-  
-  ❗Pop-up with a bit of information about the Pomodoro time-management technique.
